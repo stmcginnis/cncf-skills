@@ -1,6 +1,6 @@
 ---
 name: cncf-contributing
-description: Ground rules for starting to contribute to any CNCF project, covering where to find the project's own rules, AI and coding-agent policy, DCO or CLA sign-off, fork and branch setup, finding and claiming an issue, and when a change needs a proposal. Use before starting work in a CNCF project repo, when setting up a fork, or when unsure what the project allows an AI agent to do.
+description: Ground rules for starting to contribute to any CNCF project, covering where to find the project's own rules, AI and coding-agent policy, DCO or CLA sign-off, fork, branch and development environment setup, finding and claiming an issue, when a change needs a proposal, and how to ask for help. Use before starting work in a CNCF project repo, when setting up a fork, or when unsure what the project allows an AI agent to do.
 license: Apache-2.0
 ---
 # Contributing to CNCF projects
@@ -30,6 +30,9 @@ instead of assuming `main`:
 If the project documents little, infer its norms from recent merged PRs and tell
 the author which points are inferred.
 
+Before the first change, read the project's docs and its recent issues, PRs
+and meeting notes ([Start Contributing](https://contribute.cncf.io/contributors/getting-started/)).
+
 ## AI use
 
 The most specific policy wins: the project's, then the Linux Foundation's.
@@ -58,8 +61,15 @@ Tell them what is missing and where to do it.
 4. Push the branch to the fork and open the PR from there
    ([GitHub docs](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project)).
 
-Enable 2FA on the GitHub account
+## Development environment
+
+Set up the environment as `CONTRIBUTING.md` or `DEVELOPMENT.md` describes. If
+the project offers Codespaces or a Dev Container, use it
 ([FAQ](https://contribute.cncf.io/contributors/faq/)).
+
+Enable 2FA on the GitHub account. Authenticate with an SSH key or a token, and
+never store a token in a plain-text file in the repository
+([Start Contributing](https://contribute.cncf.io/contributors/getting-started/)).
 
 ## Find and claim an issue
 
@@ -70,6 +80,11 @@ Enable 2FA on the GitHub account
 3. Comment that you would like to work on it and wait for a maintainer.
 4. Do not open a PR without commenting first, and do not hold several issues at
    once ([FAQ](https://contribute.cncf.io/contributors/faq/)).
+5. If the author cannot finish the issue, say so in the issue and release it.
+   Do not leave it claimed with no activity.
+
+If no issue covers a bug or a gap in the docs, file one
+([FAQ](https://contribute.cncf.io/contributors/faq/)).
 
 ## Proposals and scope
 
@@ -81,6 +96,15 @@ the change inside the issue. Start small, with one PR at a time.
 
 Use the channels the guide or README lists: Slack, a mailing list or community
 meetings. If none are listed, ask in the issue.
+
+- Try the docs and the software first. Ask about this project, not for general
+  mentoring or language lessons
+  ([Start Contributing](https://contribute.cncf.io/contributors/getting-started/)).
+- Do not ask for exact code or wording. Write it, then ask for feedback.
+- For a build or setup problem, give the OS, tool versions, the exact command,
+  the full error and what you tried. Ask in the project's Slack first, then
+  Discussions. Open an issue only for a likely bug in the project
+  ([FAQ](https://contribute.cncf.io/contributors/faq/)).
 
 ## Tell the author
 

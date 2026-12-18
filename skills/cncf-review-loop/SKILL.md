@@ -29,7 +29,9 @@ issue, checks and approver. Tell the author which rules you inferred.
 1. Check the issue is not claimed and no PR exists for it. Follow the project's
    rule on claiming, and comment first
    ([FAQ](https://contribute.cncf.io/contributors/faq/)).
-2. Use the project's PR title format and fill the whole template. Link the issue.
+2. Use the project's PR title and commit message format and fill the whole
+   template. Link the issue with `Fixes #<issue>` in the PR description
+   ([FAQ](https://contribute.cncf.io/contributors/faq/)).
 3. Sign commits if the project asks for a DCO (`git commit -s`) or a CLA.
 4. Run the project's local checks before pushing. Do not skip them.
 5. Read a failing check's log before changing anything. Fix the change when
@@ -37,9 +39,14 @@ issue, checks and approver. Tell the author which rules you inferred.
    and ask a maintainer once.
 6. Answer every review comment, and say which commit addresses which point.
    Keep the PR inside the issue's scope. Check the guide before force-pushing.
-7. If nobody reviews, ping once after a week, then use the project's Slack
-   channel or meeting
-   ([FAQ](https://contribute.cncf.io/contributors/faq/)). Avoid repeat pings.
+7. A first review usually takes 2 to 7 days. If nobody reviews, ping once in
+   the second week. From the third week, ask politely in the project's Slack
+   channel or meeting. Ping at most once a week, and do not tag maintainers
+   who are not involved
+   ([FAQ](https://contribute.cncf.io/contributors/faq/)).
+
+Review is asynchronous. Time zones, holidays and release crunches slow it
+down ([Start Contributing](https://contribute.cncf.io/contributors/getting-started/)).
 
 ## Work safely
 

@@ -17,7 +17,7 @@ pages it will be written from.
 
 | Skill | Use it for |
 |---|---|
-| [`cncf-contributing`](skills/cncf-contributing/SKILL.md) | Community channels, choosing a project, finding and claiming issues, dev setup |
+| [`cncf-contributing`](skills/cncf-contributing/SKILL.md) | Where to find a project's rules, AI policy, sign-off, fork and dev setup, finding and claiming issues, asking for help |
 | [`cncf-mentorship`](skills/cncf-mentorship/SKILL.md) | LFX Mentorship, Google Summer of Code, Outreachy |
 | [`cncf-review-loop`](skills/cncf-review-loop/SKILL.md) | Opening a pull request and moving it through review and merge, failing checks, what an agent may do for the author |
 
